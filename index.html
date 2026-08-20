@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Playbook Digital Marketing Relatte 2026 — Cici Sherlly</title>
+    <meta name="description" content="Playbook Digital Marketing Relatte 2026 untuk Cici Sherlly — Coffee Spread Brand. Re-think Your Latte.">
+    <style>
+        :root {
+            --coffee-dark: #3E2723;
+            --coffee-medium: #5D4037;
+            --coffee-light: #8D6E63;
+            --cream: #F5F0E8;
+            --cream-dark: #EDE0D4;
+            --milk: #FFF8F0;
+            --gold: #D4A574;
+            --accent: #A0826D;
+            --green: #6B8E5A;
+            --text: #2D1B0E;
+            --text-light: #5D4037;
+            --white: #FFFFFF;
+            --shadow: 0 2px 12px rgba(62, 39, 35, 0.08);
+            --shadow-lg: 0 8px 32px rgba(62, 39, 35, 0.12);
+            --radius: 16px;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+            background: var(--cream);
+            color: var(--text);
+            line-height: 1.8;
+            scroll-behavior: smooth;
+        }
+
+        /* NAV */
+        nav {
+            position: sticky; top: 0; z-index: 1000;
+            background: rgba(62, 39, 35, 0.95);
+            backdrop-filter: blur(12px);
+            padding: 12px 20px;
+            display: flex; align-items: center; justify-content: space-between;
+            flex-wrap: wrap; gap: 10px;
+            box-shadow: 0 2px 20px rgba(62, 39, 35, 0.3);
+        }
+        nav .logo { color: var(--cream); font-weight: 700; font-size: 1.1rem; display: flex; align-items: center; gap: 8px; }
+        nav .logo span { color: var(--gold); }
+        nav ul { list-style: none; display: flex; gap: 4px; flex-wrap: wrap; }
+        nav ul li a {
+            color: var(--cream-dark); text-decoration: none; font-size: 0.85rem;
+            padding: 6px 12px; border-radius: 8px; transition: all 0.2s;
+        }
+        nav ul li a:hover { background: var(--coffee-medium); color: var(--white); }
+
+        /* HERO */
+        .hero {
+            background: linear-gradient(135deg, #3E2723 0%, #5D4037 50%, #6B4423 100%);
+            color: var(--cream);
+            padding: 80px 20px 60px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '☕'; position: absolute; font-size: 20rem; opacity: 0.05;
+            top: 50%; left: 50%; transform: translate(-50%, -50%);
+        }
+        .hero h1 { font-size: 2.8rem; font-weight: 800; margin-bottom: 12px; letter-spacing: -0.5px; }
+        .hero h1 span { color: var(--gold); }
+        .hero .subtitle { font-size: 1.15rem; color: var(--cream-dark); margin-bottom: 8px; }
+        .hero .tagline {
+            display: inline-block; margin-top: 16px; padding: 8px 24px;
+            background: rgba(212, 165, 116, 0.15); border: 1px solid var(--gold);
+            border-radius: 50px; color: var(--gold); font-size: 0.9rem; font-style: italic;
+        }
+        .hero .meta { margin-top: 24px; font-size: 0.85rem; color: var(--cream-dark); opacity: 0.7; }
+
+        /* CONTAINER */
+        .container { max-width: 860px; margin: 0 auto; padding: 40px 20px; }
+
+        /* SECTION */
+        section { margin-bottom: 60px; }
+        section h2 {
+            font-size: 1.8rem; color: var(--coffee-dark); margin-bottom: 20px;
+            padding-bottom: 10px; border-bottom: 3px solid var(--gold);
+            display: flex; align-items: center; gap: 10px;
+        }
+        section h3 { font-size: 1.25rem; color: var(--coffee-medium); margin: 28px 0 12px; }
+        section h4 { font-size: 1.05rem; color: var(--text-light); margin: 20px 0 8px; }
+        section p { margin-bottom: 12px; color: var(--text); }
+        section ul, section ol { margin: 12px 0 16px 20px; }
+        section li { margin-bottom: 6px; }
+        section strong { color: var(--coffee-dark); }
+
+        /* CARDS */
+        .card {
+            background: var(--white); border-radius: var(--radius);
+            padding: 24px; box-shadow: var(--shadow); margin: 16px 0;
+            border: 1px solid var(--cream-dark);
+        }
+
+        /* TABLE */
+        table {
+            width: 100%; border-collapse: collapse; margin: 16px 0;
+            background: var(--white); border-radius: var(--radius);
+            overflow: hidden; box-shadow: var(--shadow); font-size: 0.9rem;
+        }
+        th { background: var(--coffee-dark); color: var(--cream); padding: 12px 14px; text-align: left; font-weight: 600; }
+        td { padding: 10px 14px; border-bottom: 1px solid var(--cream-dark); }
+        tr:hover td { background: var(--milk); }
+        tr:last-child td { border-bottom: none; }
+
+        /* BADGE */
+        .badge {
+            display: inline-block; padding: 4px 12px; border-radius: 20px;
+            font-size: 0.75rem; font-weight: 600; margin: 2px;
+        }
+        .badge-brown { background: var(--coffee-light); color: var(--white); }
+        .badge-gold { background: var(--gold); color: var(--white); }
+        .badge-green { background: var(--green); color: var(--white); }
+
+        /* CHECKBOX */
+        .checklist { list-style: none; margin-left: 0; }
+        .checklist li { padding: 8px 0 8px 28px; position: relative; }
+        .checklist li::before {
+            content: '☐'; position: absolute; left: 0; color: var(--gold);
+            font-size: 1.2rem;
+        }
+
+        /* CODE BLOCK */
+        .code-block {
+            background: var(--coffee-dark); color: var(--cream);
+            border-radius: 12px; padding: 20px; margin: 16px 0;
+            font-family: 'SF Mono', 'Fira Code', monospace; font-size: 0.85rem;
+            overflow-x: auto; line-height: 1.6;
+        }
+        .code-block .label { color: var(--gold); font-weight: 600; margin-bottom: 8px; display: block; }
+
+        /* PILLAR GRID */
+        .pillar-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 16px 0; }
+        .pillar {
+            background: var(--white); border-radius: 12px; padding: 16px;
+            text-align: center; box-shadow: var(--shadow); border-top: 4px solid var(--gold);
+        }
+        .pillar .emoji { font-size: 2rem; }
+        .pillar .name { font-weight: 600; color: var(--coffee-dark); margin: 8px 0 4px; font-size: 0.85rem; }
+        .pillar .pct { color: var(--accent); font-size: 0.8rem; }
+
+        /* PHASE TIMELINE */
+        .timeline { display: flex; flex-direction: column; gap: 0; margin: 20px 0; }
+        .timeline-item {
+            display: flex; gap: 16px; padding: 16px 0;
+            border-left: 3px solid var(--gold); padding-left: 20px;
+            position: relative; margin-left: 8px;
+        }
+        .timeline-item::before {
+            content: ''; position: absolute; left: -7px; top: 20px;
+            width: 11px; height: 11px; border-radius: 50%;
+            background: var(--gold); border: 2px solid var(--cream);
+        }
+        .timeline-item .phase-title { font-weight: 700; color: var(--coffee-dark); }
+        .timeline-item .phase-desc { color: var(--text-light); font-size: 0.9rem; }
+
+        /* FORMAT CARD */
+        .format-card {
+            background: var(--white); border-radius: var(--radius); padding: 20px;
+            margin: 12px 0; box-shadow: var(--shadow); border-left: 4px solid var(--coffee-light);
+        }
+        .format-card .format-title { font-weight: 700; color: var(--coffee-dark); margin-bottom: 8px; }
+        .format-card .format-dur { color: var(--gold); font-size: 0.8rem; }
+
+        /* TIP BOX */
+        .tip-box {
+            background: linear-gradient(135deg, #F5F0E8, #EDE0D4);
+            border-left: 4px solid var(--green); border-radius: 12px;
+            padding: 16px 20px; margin: 16px 0;
+        }
+        .tip-box .tip-label { font-weight: 700; color: var(--green); font-size: 0.8rem; text-transform: uppercase; }
+        .tip-box p { margin: 4px 0 0; }
+
+        /* ALERT */
+        .alert {
+            background: #FFF3E0; border: 1px solid var(--gold); border-radius: 12px;
+            padding: 16px 20px; margin: 16px 0; font-size: 0.9rem;
+        }
+        .alert strong { color: #E65100; }
+
+        /* QUICK START */
+        .quick-start {
+            background: var(--coffee-dark); color: var(--cream);
+            border-radius: var(--radius); padding: 32px; margin: 24px 0;
+        }
+        .quick-start h3 { color: var(--gold); }
+        .quick-start .checklist li::before { color: var(--gold); }
+        .quick-start .checklist li { color: var(--cream-dark); border-bottom: 1px solid rgba(212,165,116,0.2); }
+        .quick-start li { color: var(--cream-dark); }
+
+        /* FOOTER */
+        footer {
+            background: var(--coffee-dark); color: var(--cream-dark);
+            text-align: center; padding: 40px 20px; margin-top: 40px;
+        }
+        footer .logo { font-size: 1.5rem; color: var(--gold); margin-bottom: 8px; }
+        footer p { font-size: 0.85rem; opacity: 0.7; }
+
+        /* MOBILE */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            nav ul { display: none; }
+            .pillar-grid { grid-template-columns: repeat(2, 1fr); }
+            table { font-size: 0.8rem; }
+            th, td { padding: 8px 10px; }
+        }
+
+        /* SMOOTH SCROLL OFFSET */
+        section { scroll-margin-top: 70px; }
+    </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+    <div class="logo">☕ <span>Relatte</span> Playbook</div>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#trend">Trend 2026</a></li>
+        <li><a href="#phase1">Phase 1</a></li>
+        <li><a href="#phase2">Phase 2</a></li>
+        <li><a href="#phase3">Cici Creator</a></li>
+        <li><a href="#phase4">Event</a></li>
+        <li><a href="#phase5">Influencer</a></li>
+        <li><a href="#phase6">Metrics</a></li>
+        <li><a href="#phase7">Growth</a></li>
+        <li><a href="#quickstart">Quick Start</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>📒 Playbook <span>Digital Marketing</span></h1>
+    <div class="subtitle">Relatte — Coffee Spread Brand</div>
+    <div class="tagline">"Re-think Your Latte" 🔄</div>
+    <div class="meta">Untuk: Cici Sherlly — Marketing & Event Specialist / Calon Creator · Disusun: Juli 2026</div>
+</div>
+
+<div class="container">
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>📌 Tentang Relatte — Quick Brief</h2>
+    <div class="card">
+        <p><strong>Relatte</strong> adalah brand coffee spread inovatif asal Indonesia. Produk utama: selai mede rasa kopi susu & dark coffee yang bisa dioles, dimakan langsung, diaduk ke minuman, atau drizzle. Dibuat dari mede premium, susu, dan kopi Indonesia asli — tanpa pengawet, tanpa cokelat.</p>
+    </div>
+
+    <h3>Produk</h3>
+    <table>
+        <tr><th>Produk</th><th>Size</th><th>Highlight</th></tr>
+        <tr><td>Dark Coffee Spread</td><td>120gr</td><td>More coffee, bolder taste</td></tr>
+        <tr><td>Milk Coffee Spread</td><td>120gr</td><td>Creamy, smooth, 15mg caffeine/serving</td></tr>
+        <tr><td>Dark Coffee Spread To Go</td><td>6gr × 10pcs</td><td>Sachet portable</td></tr>
+        <tr><td>Milk Coffee Spread To Go</td><td>6gr × 10pcs</td><td>Sachet portable</td></tr>
+        <tr><td>Coffee Cookie (Karet Relatte)</td><td>Limited</td><td>Innovative snack collab</td></tr>
+    </table>
+
+    <div class="card">
+        <p><strong>Channel penjualan:</strong> Shopee, Tokopedia, Shopify (relatte.com), Pre-Order Singapore</p>
+        <p><strong>Sosial media:</strong> Instagram (@can.relatte), TikTok</p>
+        <p><strong>Positioning:</strong> "Familiar in flavour, new in form — making coffee feel relatable and human again."</p>
+    </div>
+
+    <h3>Target Audience</h3>
+    <div style="display:flex; flex-wrap:wrap; gap:6px;">
+        <span class="badge badge-brown">Gen Z & Millennial (18-35)</span>
+        <span class="badge badge-gold">Coffee lovers</span>
+        <span class="badge badge-green">Foodie & snack explorer</span>
+        <span class="badge badge-brown">Health-conscious</span>
+        <span class="badge badge-gold">Office worker & student</span>
+    </div>
+</section>
+
+<!-- TREND -->
+<section id="trend">
+    <h2>🎯 Strategi Big Picture 2026</h2>
+    <h3>Trend 2026 yang Relevan untuk Relatte</h3>
+    <div class="timeline">
+        <div class="timeline-item"><div><div class="phase-title">1. Reels Dominance</div><div class="phase-desc">IG Reels = format #1 untuk reach. Algoritma 2026 prioritaskan video 7-15 detik.</div></div></div>
+        <div class="timeline-item"><div><div class="phase-title">2. Creator-Led Marketing</div><div class="phase-desc">59% marketer naikkan kolaborasi creator. Brand-owned creator (Cici Sherlly) = aset terbesar.</div></div></div>
+        <div class="timeline-item"><div><div class="phase-title">3. DM Shares > Likes</div><div class="phase-desc">Share ke DM jadi metrik utama. Konten harus "shareable".</div></div></div>
+        <div class="timeline-item"><div><div class="phase-title">4. Trial Reels</div><div class="phase-desc">Fitur IG 2026 untuk test konten ke non-follower. A/B testing.</div></div></div>
+        <div class="timeline-item"><div><div class="phase-title">5. Original Audio Trend</div><div class="phase-desc">Audio original/voiceover perform 3x lebih baik dari trending audio untuk brand.</div></div></div>
+        <div class="timeline-item"><div><div class="phase-title">6. Carousel Comeback</div><div class="phase-desc">Carousel engagement naik 40%. Bagus untuk edukasi & storytelling.</div></div></div>
+        <div class="timeline-item"><div><div class="phase-title">7. AI-Optimized Ads</div><div class="phase-desc">Meta Advantage+ makin cerdas. Creative masih raja.</div></div></div>
+        <div class="timeline-item"><div><div class="phase-title">8. Authentic > Polished</div><div class="phase-desc">Konten raw, BTS, human feel menang vs produksi terlalu slick.</div></div></div>
+        <div class="timeline-item"><div><div class="phase-title">9. Community via DM & Groups</div><div class="phase-desc">Broadcast channel IG & komunitas privat jadi channel retensi utama.</div></div></div>
+        <div class="timeline-item"><div><div class="phase-title">10. Shoppable Content</div><div class="phase-desc">IG Shopping, tag produk. Frictionless dari lihat → beli.</div></div></div>
+    </div>
+</section>
+
+<!-- PHASE 1 -->
+<section id="phase1">
+    <h2>🎬 Phase 1: Setup & Foundation (Minggu 1-2)</h2>
+
+    <h3>1.1 Optimize Instagram Profile</h3>
+    <ul class="checklist">
+        <li><strong>Bio:</strong> clear value proposition + CTA — contoh: <code>☕ Coffee you can SPREAD | Re-think your latte 🔄 | 🛒 Shopee & Tokopedia | 🇸🇬 Pre-order open</code></li>
+        <li><strong>Link in bio:</strong> Linktree/Beacons → Shopee, Tokopedia, website, TikTok</li>
+        <li><strong>Highlights covers:</strong> uniform design (Products, Reviews, How-to, Events, FAQ, BTS)</li>
+        <li><strong>Profile picture:</strong> logo atau produk close-up yang recognizable</li>
+        <li><strong>Switch to Creator/Professional account</strong> untuk analytics akses</li>
+    </ul>
+
+    <h3>1.2 Content Pillars (5 Pilar)</h3>
+    <div class="pillar-grid">
+        <div class="pillar"><div class="emoji">🎬</div><div class="name">Product Demo</div><div class="pct">30%</div></div>
+        <div class="pillar"><div class="emoji">😂</div><div class="name">Relatable/Humor</div><div class="pct">25%</div></div>
+        <div class="pillar"><div class="emoji">📖</div><div class="name">Storytelling/BTS</div><div class="pct">20%</div></div>
+        <div class="pillar"><div class="emoji">⭐</div><div class="name">Social Proof/UGC</div><div class="pct">15%</div></div>
+        <div class="pillar"><div class="emoji">🎉</div><div class="name">Event/Community</div><div class="pct">10%</div></div>
+    </div>
+
+    <h3>1.3 Visual Identity Guide</h3>
+    <div class="card">
+        <p><strong>Color palette:</strong> Coffee brown, cream/milk white, warm earth tones</p>
+        <p><strong>Aesthetic:</strong> Clean, cozy, appetizing, warm lighting</p>
+        <p><strong>Font:</strong> Modern sans-serif (clean, readable)</p>
+        <p><strong>Tone:</strong> Playful, relatable, warm, sedikit cheeky ("Relatte gak?" vibes)</p>
+        <p><strong>Photo style:</strong> Close-up produk, drip/spread shots, lifestyle dengan tangan orang (human touch)</p>
+    </div>
+
+    <h3>1.4 Tools Setup</h3>
+    <table>
+        <tr><th>Tool</th><th>Fungsi</th></tr>
+        <tr><td>CapCut</td><td>Editing Reels/TikTok (free, powerful)</td></tr>
+        <tr><td>Canva</td><td>Design carousel, story, thumbnail</td></tr>
+        <tr><td>Notion / Google Sheets</td><td>Content calendar & tracking</td></tr>
+        <tr><td>Meta Business Suite</td><td>Schedule & analytics IG/FB</td></tr>
+        <tr><td>Google Analytics</td><td>Track website traffic dari sosmed</td></tr>
+    </table>
+</section>
+
+<!-- PHASE 2 -->
+<section id="phase2">
+    <h2>📅 Phase 2: Content Engine (Minggu 3-6)</h2>
+
+    <h3>2.1 Content Calendar (Mingguan)</h3>
+    <table>
+        <tr><th>Hari</th><th>Format</th><th>Pilar</th><th>Waktu Post</th></tr>
+        <tr><td>Senin</td><td>Reels 7-15s</td><td>Product Demo</td><td>12:00 & 19:00</td></tr>
+        <tr><td>Selasa</td><td>Carousel 5-7 slide</td><td>Storytelling/BTS</td><td>18:00</td></tr>
+        <tr><td>Rabu</td><td>Reels 10-15s</td><td>Humor/Relatable</td><td>12:00 & 19:00</td></tr>
+        <tr><td>Kamis</td><td>Story + Poll</td><td>Engagement</td><td>09:00</td></tr>
+        <tr><td>Jumat</td><td>Reels 7-15s</td><td>UGC/Review</td><td>19:00</td></tr>
+        <tr><td>Sabtu</td><td>Reels + Event</td><td>Event/Community</td><td>12:00</td></tr>
+        <tr><td>Minggu</td><td>Carousel/Photo</td><td>Product Highlight</td><td>11:00</td></tr>
+    </table>
+
+    <div class="tip-box">
+        <div class="tip-label">Frekuensi Posting</div>
+        <p><strong>Reels:</strong> 4-5×/minggu (prioritas #1) · <strong>Story:</strong> 3-5×/hari · <strong>Carousel:</strong> 2×/minggu · <strong>Feed post:</strong> 1-2×/minggu</p>
+    </div>
+
+    <h3>2.2 Reels Format yang WORK di 2026</h3>
+
+    <div class="format-card">
+        <div class="format-title">Format A: "The Hook Demo"</div>
+        <div class="format-dur">⏱️ 7-12 detik</div>
+        <div class="code-block">
+<span class="label">Script Flow:</span>
+[0-2s] Hook visual: spread Relatte ke roti/cracker, close-up slow-mo
+[2-5s] Text overlay: "Kopi yang dioles, bukan diminum ☕🍞"
+[5-10s] Bite shot + reaction (makan, mata berbinar)
+[10-12s] CTA: "Link bio buat nyobain 👆"
+Audio: original voiceover atau lo-fi beat
+        </div>
+    </div>
+
+    <div class="format-card">
+        <div class="format-title">Format B: "POV Relatable"</div>
+        <div class="format-dur">⏱️ 10-15 detik</div>
+        <div class="code-block">
+<span class="label">Script Flow:</span>
+[0-3s] POV: "kamu nemu cara makan kopi tanpa bikin meja berantakan"
+[3-8s] Show: Relatte To Go sachet, tear, squeeze, eat — di meeting/kantor
+[8-12s] Text: "Relatte To Go — coffee break tanpa drama"
+[12-15s] Logo + CTA
+Audio: trending sound (<10K uses untuk mudah naik)
+        </div>
+    </div>
+
+    <div class="format-card">
+        <div class="format-title">Format C: "Recipe/Creation"</div>
+        <div class="format-dur">⏱️ 15-20 detik</div>
+        <div class="code-block">
+<span class="label">Script Flow:</span>
+[0-3s] "3 cara makan Relatte yang gak biasa"
+[3-7s] #1: Spread di croissant + drizzle
+[7-11s] #2: Stir ke oat milk jadi latte instan
+[11-15s] #3: Eat straight from sachet (guilty pleasure)
+[15-20s] "Kamu yang mana? Comment 👇"
+Audio: upbeat, original voiceover
+        </div>
+    </div>
+
+    <div class="format-card">
+        <div class="format-title">Format D: "UGC Repost"</div>
+        <div class="format-dur">⏱️ Variabel</div>
+        <div class="code-block">
+<span class="label">Flow:</span>
+- Repost video customer makan Relatte (izin dulu!)
+- Add text: "Review dari @username — bikin kita makin semangat ☕❤️"
+- CTA: "Mau nyobain? Link bio"
+        </div>
+    </div>
+
+    <h3>2.3 Carousel Format</h3>
+    <div class="format-card">
+        <div class="format-title">Carousel A: "Edukasi Produk" (5-7 slide)</div>
+        <div class="code-block">
+Slide 1: Hook — "Kenapa Relatte bukan sekadar selai?"
+Slide 2: 100% kopi asli (foto biji kopi)
+Slide 3: Mede premium (foto cashew)
+Slide 4: Tanpa pengawet, tanpa cokelat
+Slide 5: 15mg caffeine per sajian
+Slide 6: Cara konsumsi (spread, stir, eat)
+Slide 7: CTA — "Shopee & Tokopedia: Relatte"
+        </div>
+    </div>
+
+    <h3>2.4 Story Strategy (Daily)</h3>
+    <table>
+        <tr><th>Waktu</th><th>Konten</th></tr>
+        <tr><td>Pagi 09:00</td><td>Morning coffee moment dengan Relatte, quote hari ini</td></tr>
+        <tr><td>Siang 12:00</td><td>Poll/quiz interaktif ("Dark or Milk today?")</td></tr>
+        <tr><td>Sore 16:00</td><td>Behind-the-scenes, sneak peek produk/event</td></tr>
+        <tr><td>Malam 20:00</td><td>UGC repost, Q&A box ("Tanya apa aja tentang Relatte")</td></tr>
+    </table>
+</section>
+
+<!-- PHASE 3 -->
+<section id="phase3">
+    <h2>👩‍💻 Phase 3: Cici Sherlly as Creator (Minggu 4-8)</h2>
+
+    <div class="card" style="border-left: 4px solid var(--gold);">
+        <h3>Persona: "The Coffee Girl Who Spreads Joy"</h3>
+        <p>Cici = wajah relatable Relatte. Bukan salesperson, tapi temen yang kenal produk banget dan excited share.</p>
+    </div>
+
+    <h3>Content Angle Cici</h3>
+    <ul>
+        <li>Day-in-the-life as marketing Relatte</li>
+        <li>Behind-the-scenes event prep</li>
+        <li>Taste test & first reactions</li>
+        <li>"Cici tries..." series (coba Relatte dengan berbagai makanan)</li>
+        <li>Vlog event coverage</li>
+        <li>Q&A tentang produk (Cici jawab as person, bukan brand voice)</li>
+    </ul>
+
+    <h3>Key Rules untuk Cici sebagai Creator</h3>
+    <table>
+        <tr><th>#</th><th>Rule</th></tr>
+        <tr><td>1</td><td><strong>Authentic > Scripted</strong> — bicara natural, boleh improvisasi</td></tr>
+        <tr><td>2</td><td><strong>Face harus muncul</strong> — orang connect dengan wajah</td></tr>
+        <tr><td>3</td><td><strong>Story first, product second</strong> — entertaining dulu, produk menyusul natural</td></tr>
+        <tr><td>4</td><td><strong>Consistent upload</strong> — minimum 3 Reels/minggu dengan Cici</td></tr>
+        <tr><td>5</td><td><strong>Engage di comment</strong> — Cici reply comment sebagai dirinya sendiri</td></tr>
+    </table>
+
+    <h3>Growth Plan Cici</h3>
+    <table>
+        <tr><th>Bulan</th><th>Goal</th><th>Output</th></tr>
+        <tr><td>Bulan 1</td><td>Foundation</td><td>12 Reels, establish persona</td></tr>
+        <tr><td>Bulan 2</td><td>Consistency</td><td>15 Reels, mulai collab micro-influencer</td></tr>
+        <tr><td>Bulan 3</td><td>Scale</td><td>20 Reels, first viral attempt, event series</td></tr>
+        <tr><td>Bulan 4-6</td><td>Authority</td><td>Cici dikenal sebagai "wajah Relatte"</td></tr>
+    </table>
+</section>
+
+<!-- PHASE 4 -->
+<section id="phase4">
+    <h2>🎉 Phase 4: Event Marketing Playbook</h2>
+
+    <h3>Event Concept Ideas</h3>
+    <div class="card">
+        <h4>A. Pop-Up "Spread Bar" ☕</h4>
+        <p>Booth di event/local cafe — visitor bikin sendiri "Relatte creation". Pilih base (roti/cracker/ice cream), pilih variant (Dark/Milk), topping. Foto hasil → post IG story tag @can.relatte → dapat sample.</p>
+    </div>
+    <div class="card">
+        <h4>B. Coffee Tasting "Re-think Your Latte"</h4>
+        <p>Blind tasting — tebak mana kopi diminum vs Relatte (dioles). Target: coffee enthusiast, food blogger. Output: content series.</p>
+    </div>
+    <div class="card">
+        <h4>C. Collab Pop-Up dengan Cafe Lokal</h4>
+        <p>Cafe partner bikin menu special pakai Relatte. Limited time menu, promo kode khusus. Cross-promote IG cafe + IG Relatte.</p>
+    </div>
+    <div class="card">
+        <h4>D. University/Office Campus Tour</h4>
+        <p>Sampling To Go sachet di kampus/kantor. Target: Gen Z & young professional. "Selfie dengan Relatte" photo booth.</p>
+    </div>
+
+    <h3>Event Marketing Timeline</h3>
+    <table>
+        <tr><th>Tahap</th><th>Timing</th><th>Aktivitas</th><th>Output</th></tr>
+        <tr><td>Pre-Event</td><td>H-7</td><td>Teaser Reels, countdown story</td><td>2-3 Reels + daily story</td></tr>
+        <tr><td>H-3</td><td>3 hari before</td><td>BTS prep, sneak peek</td><td>1 Reels + story</td></tr>
+        <tr><td>H-1</td><td>1 day before</td><td>Last call, excitement build</td><td>Story + Reels</td></tr>
+        <tr><td>During</td><td>H-day</td><td>Live story, real-time Reels</td><td>5-10 story + 1-2 Reels</td></tr>
+        <tr><td>Post</td><td>H+1 to H+3</td><td>Recap Reels, UGC repost</td><td>2 Reels + story</td></tr>
+        <tr><td>H+7</td><td>1 week after</td><td>Analytics recap, testimonial</td><td>1 Carousel</td></tr>
+    </table>
+
+    <h3>Event Checklist</h3>
+    <ul class="checklist">
+        <li>Konsep & objective event (awareness/sampling/sales)</li>
+        <li>Budget & timeline</li>
+        <li>Venue/partner (cafe, kampus, pop-up space)</li>
+        <li>Booth design (sesuai visual identity Relatte)</li>
+        <li>Product stock (sample To Go + full size)</li>
+        <li>Merch (sticker, tote bag — Instagrammable)</li>
+        <li>Photo booth / Instagrammable corner</li>
+        <li>Wi-fi untuk live posting</li>
+        <li>Tim: Cici (host), 1-2 staff booth</li>
+        <li>Content shot list (foto & video)</li>
+        <li>Hashtag: #RelatteEvent #ReThinkYourLatte #SpreadTheJoy</li>
+        <li>Follow-up: simpan kontak visitor</li>
+    </ul>
+</section>
+
+<!-- PHASE 5 -->
+<section id="phase5">
+    <h2>🤝 Phase 5: Influencer & Creator Collab</h2>
+
+    <h3>Tier Strategy</h3>
+    <table>
+        <tr><th>Tier</th><th>Follower</th><th>Budget</th><th>Output</th><th>Target</th></tr>
+        <tr><td>Nano</td><td>1K-10K</td><td>Barter produk</td><td>1 Reels + 1 Story</td><td>Authentic review, niche</td></tr>
+        <tr><td>Micro</td><td>10K-50K</td><td>Rp 500K-2M</td><td>1 Reels + 2 Story + TikTok</td><td>Targeted audience, conversion</td></tr>
+        <tr><td>Mid</td><td>50K-200K</td><td>Rp 2M-8M</td><td>2 Reels + Feed + TikTok</td><td>Brand awareness boost</td></tr>
+        <tr><td>Creator Collab</td><td>Cici + micro</td><td>Joint content</td><td>2-3 Reels cross-post</td><td>Audience exchange</td></tr>
+    </table>
+
+    <h3>Ideal Creator Profile</h3>
+    <div style="display:flex; flex-wrap:wrap; gap:6px;">
+        <span class="badge badge-brown">Food reviewer</span>
+        <span class="badge badge-gold">Coffee enthusiast</span>
+        <span class="badge badge-green">Lifestyle creator</span>
+        <span class="badge badge-brown">Snack reviewer</span>
+        <span class="badge badge-gold">Gen Z-Millennial urban</span>
+        <span class="badge badge-green">Engagement rate ≥ 3%</span>
+    </div>
+
+    <h3>Outreach Template</h3>
+    <div class="code-block">
+<span class="label">DM/Email Template:</span>
+Subject: Collab yuk! ☕ Relatte x [Nama Creator]
+
+Hai [Nama]!
+
+Gita dari Relatte nih ☕ Kami lihat konten kamu tentang [food/coffee/snack]
+keren banget, vibes-nya match sama brand kami.
+
+Relatte = coffee spread pertama di Indonesia. Kopi yang dioles, bukan
+diminum. We'd love to send you sample + collab untuk content.
+
+Interested? Reply aja ya, kita bahas lebih detail 🙏
+
+Best,
+Cici Sherlly - Relatte Marketing
+    </div>
+</section>
+
+<!-- PHASE 6 -->
+<section id="phase6">
+    <h2>📊 Phase 6: Metrics & Optimization</h2>
+
+    <h3>KPI Dashboard (Track Mingguan)</h3>
+    <table>
+        <tr><th>Metric</th><th>Bulan 1</th><th>Bulan 3</th><th>Bulan 6</th></tr>
+        <tr><td>Follower growth</td><td>+500/bln</td><td>+1,500/bln</td><td>+3,000/bln</td></tr>
+        <tr><td>Reels views (avg)</td><td>1,000</td><td>5,000</td><td>15,000</td></tr>
+        <tr><td>Engagement rate</td><td>3%</td><td>5%</td><td>6%</td></tr>
+        <tr><td>DM shares (per post)</td><td>10</td><td>30</td><td>80</td></tr>
+        <tr><td>Saves (carousel)</td><td>20</td><td>50</td><td>100</td></tr>
+        <tr><td>Link clicks (bio)</td><td>50/bln</td><td>200/bln</td><td>500/bln</td></tr>
+        <tr><td>Event attendance</td><td>1/bln</td><td>2/bln</td><td>4/bln</td></tr>
+    </table>
+
+    <h3>Monthly Review Ritual</h3>
+    <div class="card">
+        <p>Setiap awal bulan, Cici review:</p>
+        <ol>
+            <li><strong>Top 3 performing content</strong> — kenapa work? replicate formatnya</li>
+            <li><strong>Bottom 3 content</strong> — kenapa flop? avoid atau improve</li>
+            <li><strong>Engagement trend</strong> — naik/turun, ada pattern waktu post?</li>
+            <li><strong>Audience growth</strong> — dari mana follower baru?</li>
+            <li><strong>Sales correlation</strong> — spike sales setelah content/event?</li>
+            <li><strong>Adjust calendar</strong> — double down yang work, drop yang tidak</li>
+        </ol>
+    </div>
+</section>
+
+<!-- PHASE 7 -->
+<section id="phase7">
+    <h2>🚀 Phase 7: Growth Hacks 2026</h2>
+
+    <h3>Viral Mechanics</h3>
+    <ul>
+        <li><strong>Trending audio jump-in</strong> — pakai audio yang sedang naik (<10K uses)</li>
+        <li><strong>Challenge format</strong> — "#RelatteChallenge: cara paling unik makan Relatte"</li>
+        <li><strong>Controversial opinion</strong> — "Kopi oles lebih enak dari kopi minum. Fight me."</li>
+        <li><strong>Series content</strong> — "Relatte x [makanan X]" tiap minggu</li>
+    </ul>
+
+    <h3>Community Building</h3>
+    <ul>
+        <li><strong>IG Broadcast Channel</strong> — "Relatte Inner Circle" untuk exclusive promo</li>
+        <li><strong>WhatsApp Group</strong> — komunitas Relatte lover (undangan via IG story)</li>
+        <li><strong>User Spotlight</strong> — tiap minggu feature 1 customer</li>
+        <li><strong>Referral program</strong> — "Tag 3 temen, diskon 10%"</li>
+    </ul>
+
+    <h3>Cross-Platform Strategy</h3>
+    <table>
+        <tr><th>Platform</th><th>Role</th><th>Content</th></tr>
+        <tr><td>Instagram</td><td>Brand hub & community</td><td>Reels, carousel, story, event</td></tr>
+        <tr><td>TikTok</td><td>Discovery & viral</td><td>Raw, trend-jumping, POV, humor</td></tr>
+        <tr><td>Shopee</td><td>Conversion</td><td>Live streaming, product video, review</td></tr>
+        <tr><td>Website</td><td>Authority & info</td><td>Product page, FAQ, blog</td></tr>
+    </table>
+
+    <h3>SEO & Discoverability</h3>
+    <div class="tip-box">
+        <div class="tip-label">Hashtag Strategy</div>
+        <p><strong>Brand:</strong> #Relatte #ReThinkYourLatte #CoffeeSpread</p>
+        <p><strong>Community:</strong> #KopiIndonesia #FoodieIndonesia #CoffeeLover</p>
+        <p><strong>Trending:</strong> sesuai momen (event, hari nasional, dll)</p>
+    </div>
+</section>
+
+<!-- QUICK START -->
+<section id="quickstart">
+    <div class="quick-start">
+        <h2>📋 Quick Start Checklist — Cici Sherlly</h2>
+
+        <h3>🟢 Minggu 1: Setup</h3>
+        <ul class="checklist">
+            <li>Audit & optimize IG profile (@can.relatte)</li>
+            <li>Define content pillars & visual identity</li>
+            <li>Buat content calendar bulan pertama (Google Sheets)</li>
+            <li>Setup tools: CapCut, Canva, Meta Business Suite</li>
+            <li>Shoot 5 "bank content" awal (demo, POV, recipe, BTS, product)</li>
+        </ul>
+
+        <h3>🟡 Minggu 2-3: Launch Content Engine</h3>
+        <ul class="checklist">
+            <li>Posting sesuai calendar (5 Reels/minggu)</li>
+            <li>Daily story (3-5×/hari)</li>
+            <li>Engage di comment & DM (30 menit/hari)</li>
+            <li>Track performance di content log</li>
+        </ul>
+
+        <h3>🟠 Minggu 4: Cici Creator Debut</h3>
+        <ul class="checklist">
+            <li>First "Morning with Cici" Reels</li>
+            <li>Introduce Cici sebagai wajah brand (carousel "Meet Cici")</li>
+            <li>Start influencer outreach (5 DM/minggu)</li>
+        </ul>
+
+        <h3>🔵 Bulan 2: Scale</h3>
+        <ul class="checklist">
+            <li>First event/pop-up</li>
+            <li>First influencer collab post</li>
+            <li>Cici 3 Reels/minggu consistently</li>
+            <li>Monthly review & adjust</li>
+        </ul>
+    </div>
+</section>
+
+<!-- TIPS -->
+<section>
+    <h2>💡 Tips Penting untuk Cici</h2>
+    <div class="card">
+        <ol>
+            <li><strong>Jangan overthink</strong> — konten pertama gak harus perfect. Posting > perfecting.</li>
+            <li><strong>Konsistensi > kualitas</strong> (di awal) — algoritma butuh data untuk belajar.</li>
+            <li><strong>Engage dulu, posting kemudian</strong> — 30 menit reply comment/DM lebih valuable dari 1 Reels extra.</li>
+            <li><strong>Repurpose everything</strong> — 1 video bisa jadi: Reels, TikTok, Story, Carousel frame, feed post.</li>
+            <li><strong>Trending adalah bonus, bukan strategi</strong> — pilih yang relate ke brand.</li>
+            <li><strong>Cici = manusia, bukan logo</strong> — orang follow manusia. Show personality!</li>
+            <li><strong>Event = content factory</strong> — 1 event = minimal 5-7 konten.</li>
+            <li><strong>Data teman terbaik</strong> — kalau format X work, buat 5 versi. Kalau flop, move on cepat.</li>
+        </ol>
+    </div>
+</section>
+
+</div><!-- /container -->
+
+<!-- FOOTER -->
+<footer>
+    <div class="logo">☕ Relatte</div>
+    <p>Playbook Digital Marketing 2026 — Cici Sherlly</p>
+    <p>"Re-think Your Latte" — Familiar in flavour, new in form</p>
+    <p style="margin-top:12px; opacity:0.5;">Disusun Juli 2026 · Next update: setelah 3 bulan eksekusi</p>
+</footer>
+
+</body>
+</html>
